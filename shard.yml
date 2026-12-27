@@ -1,0 +1,10 @@
+name: ara5056
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Kids Animation Organizer — kids animation organizer with cards, collections, records and shared responsibilities (ARA 5056, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5056:
+    main: src/main.cr
